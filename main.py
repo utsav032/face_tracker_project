@@ -72,11 +72,11 @@ while True:
             mouth_ratio = mouth_height / mouth_width
 
             if mouth_ratio > 0.35:
-                expression = "Surprised / Mouth Open 😮"
+                expression = "Surprised / Mouth Open "
             elif mouth_width > 75:
-                expression = "Smiling 😊"
+                expression = "Smiling "
             else:
-                expression = "Neutral 😐"
+                expression = "Neutral "
 
             # Draw face key points
             cv2.circle(frame, mouth_left, 4, (255, 255, 0), -1)
